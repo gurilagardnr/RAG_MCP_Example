@@ -88,3 +88,9 @@ Once the server is running, Claude has access to two tools:
 - Only `.py` files are currently indexed. Extending to other languages requires adding splitters in `ingest.py`.
 - The `nuke.py` script is a quick utility to drop a single collection by name — edit the collection name before running.
 - Chunk size and overlap are configurable constants at the top of `ingest.py`.
+
+## Final Word
+
+-Claude only wrote the README.
+-Gemini wrote the code.
+-100% vibe coded, only tested/used on CachyOS.
